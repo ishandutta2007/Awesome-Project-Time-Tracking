@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Project-Time-Tracking?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Project-Time-Tracking?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Project-Time-Tracking?style=flat-square&logo=github&color=9cf" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Project-Time-Tracking?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Project-Time-Tracking?style=flat-square&color=blue" alt="License" /></a>
@@ -40,7 +40,7 @@ The **global time tracking software market** was valued at **~$2.8B in 2023** an
 
 # 💻 Open-Source GitHub Projects
 
-| Stars | Project | License | Language | Description |
+| GitHub_Stars | Project | License | Language | Description |
 |-------|---------|---------|----------|-------------|
 | [![ActivityWatch Stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers) | **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** | MPL-2.0 | Python/JS | **19.2k ⭐** — Privacy-first automatic activity tracker (apps, windows, browser tabs). Local-only data. Best for personal productivity insight, not billing. |
 | [![Kimai Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) | **[Kimai](https://github.com/kimai/kimai)** | AGPL-3.0 | PHP | **5.2k ⭐** — Most mature open-source project time tracker. Customers → projects → activities hierarchy, invoicing (PDF/DOCX), budgets, rates, roles, LDAP/SAML, JSON API, plugin marketplace. Docker & Cloud. Best for agencies/freelancers needing billable→invoice at zero license cost. |
@@ -115,3 +115,12 @@ Thank you for being part of the community! 🙏
   <b>Made for agency owners, freelancers, project managers, and developers evaluating project time tracking infrastructure.</b><br>
   Let's make billable time tracking more open, invoice-ready, and operationally honest. 🚀
 </p>
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Project-Time-Tracking&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Project-Time-Tracking_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Project-Time-Tracking_growth.svg">
+  </picture>
+</a>
