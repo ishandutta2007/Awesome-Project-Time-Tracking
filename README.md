@@ -9,6 +9,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Project-Time-Tracking?style=flat-square&color=blue" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Project-Time-Tracking/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github" alt="PRs Welcome" /></a>
   <img src="https://img.shields.io/badge/Last%20Updated-Dec%202026-brightgreen?style=flat-square" alt="Last Updated" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
@@ -86,6 +87,27 @@ The **global time tracking software market** was valued at **~$2.8B in 2023** an
 - **Self-hosting requires operational ownership**: Server management, backups, security patching, and database maintenance are your responsibility. Kimai & Ever Gauzy need web server + DB; Solidtime pairs with a Solidtime account (self-hosted or cloud).
 - **Feature gaps vary**: Kimai covers invoicing/budgets but lacks native accounting sync (Harvest → Xero/QuickBooks). Traggo is tag-based without project hierarchies — flexible but unconventional for teams expecting customer/project structures. Super Productivity excels at dev workflow integration but isn't a full invoicing platform.
 - **Licensing varies**: Kimai (AGPL-3.0), Solidtime (AGPL-3.0), Traggo (GPL-3.0), Ever Gauzy (AGPL-3.0), ActivityWatch (MPL-2.0), Timewarrior (MIT), Super Productivity (MIT), Timetrap (MIT), arbtt (GPL-2.0), Watson (MIT). AGPL may have implications for hosted service distribution.
+
+---
+
+## ❤️ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with colleagues and friends
+- 💡 **Contributing** new tools or corrections via PR
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — your support keeps this list maintained and growing!
+
+Thank you for being part of the community! 🙏
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Project-Time-Tracking&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Project-Time-Tracking&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Project-Time-Tracking&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Project-Time-Tracking&type=date&legend=top-left)
 
 ---
 
